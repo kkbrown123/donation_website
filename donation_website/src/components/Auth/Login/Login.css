@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&display=swap');
+
+
+.auth-container {
+  background-image:
+      linear-gradient(
+    rgba(252, 238, 206, 0.61),
+    rgba(206, 147, 9, 0.61)
+  ), url("../../../assets/asset1_dono.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100vw;
+  top: 0%;
+
+  position: absolute;
+}
+
+.auth-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 250px;
+  height: 330px;
+  background-color: rgba(252, 238, 206, 0.5);;
+  }
+
+
+.auth-box h2{
+    position: relative;
+    top: -10%;
+    color: #576238 ;
+    opacity: 1;
+    font-size:195%;
+    font-family: "Goldman", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+.form input{
+  position: relative;
+  left: -5%;
+  width: 100%;
+  color: #576238;
+  padding: 10px;
+   background-color: #FAE3AD;
+  margin: 15px 0;
+  border-radius: 8px;
+  border: 3px solid #576238;
+
+
+    
+    opacity: 1;
+    font-size:100%;
+    font-family: "Goldman", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+
+}
+
+input::placeholder {
+  color: #576238;
+  opacity: 0.8; /* prevents browser default fading */
+}
+
+
+.form button{
+  position: relative;
+  margin-top: 8%;
+  width: 50%;
+  padding: 10px;
+  background-color: #556b2f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+font-family: "Goldman", sans-serif;
+font-weight: 700;
+font-style: normal;
+
+}
+
+
+.form{
+  position: relative;
+  top: -8%;
+ 
+}
+
+.link{
+  color: #556b2f;
+}
+.link:hover{
+  color: #000;
+}
+p{
+
+font-family: "Goldman", sans-serif;
+font-weight: 700;
+font-style: normal;
+font-size: 14px;
+}
+

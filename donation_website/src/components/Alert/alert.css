@@ -1,0 +1,98 @@
+/* Overlay */
+.alert-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Alert Box */
+.alert-box {
+  width: 350px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: pop 0.25s ease;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.alert-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.alert-header h3 {
+  margin: 0;
+}
+
+/* Body */
+.alert-body {
+  padding: 20px;
+  color: #444;
+}
+
+/* Footer */
+.alert-footer {
+  padding: 15px;
+  text-align: right;
+}
+
+.alert-btn {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+.alert-btn:hover {
+  opacity: 0.9;
+}
+
+/* Close button */
+.alert-close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Types */
+.alert-box.success {
+  border-top: 5px solid #4CAF50;
+}
+
+.alert-box.error {
+  border-top: 5px solid #f44336;
+}
+
+.alert-box.warning {
+  border-top: 5px solid #ff9800;
+}
+
+.alert-box.info {
+  border-top: 5px solid #2196f3;
+}
+
+/* Animation */
+@keyframes pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
